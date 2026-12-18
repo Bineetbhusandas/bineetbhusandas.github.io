@@ -25,9 +25,9 @@ Just double-click `index.html` — it opens in your browser. No server needed.
 3. Set **Public**. Don't add a README (we'll push our own). Create repository.
 
 ### Step 2 — Push the portfolio files
-Open a terminal in the `portfolio` folder and run:
+Open a terminal in the repository folder and run:
 ```powershell
-cd "C:\PSABDP\SMART_NAV_REPO\Career-Transition-Agent\portfolio"
+cd "D:\02_Dev\Repos\bineetbhusandas.github.io"
 git init
 git add .
 git commit -m "Portfolio website"
@@ -50,7 +50,7 @@ A `bineetdas.dev` or `.com` (~₹800–1,200/yr) looks even more premium. Option
 ## C) Update the site later
 Edit any file, then:
 ```powershell
-cd "C:\PSABDP\SMART_NAV_REPO\Career-Transition-Agent\portfolio"
+cd "D:\02_Dev\Repos\bineetbhusandas.github.io"
 git add .
 git commit -m "Update content"
 git push
@@ -73,20 +73,20 @@ Java"* find YOU, on YOUR terms — not a random profile.
 download. Put it in:
 - LinkedIn **headline/Featured/Contact info** and the **Website** field.
 - Naukri & Instahyre profile (Online Profile/links).
-- The top of your **resume** (add `Portfolio: bineetbhusandas.github.io`).
+- The top of your **resume** (the contact line links to it).
 - Your **email signature** and cold outreach messages.
 
 **4. It controls the narrative.** Recruiters see your strongest framing first: millions of events/day,
-reusable frameworks, Module Lead / Lead Developer, zero critical defects.
+reusable frameworks, Module Lead / Lead Developer, zero critical defects at go-live.
 
 ---
 
 ## E) HOW TO USE IT TO ATTRACT RECRUITERS (action list)
 
-1. **Add the link to your resume header** and regenerate the PDFs (one line: `Portfolio: bineetbhusandas.github.io`).
+1. **Keep the link in your resume header** (already there).
 2. **Put it in your LinkedIn** "Featured" section + the Website/Contact field. Pin it.
 3. **Cold-DM recruiters** with it:
-   > *"Hi [Name], I'm a Java backend engineer (nearly 5 yrs, Spring Boot + AWS + microservices). Quick snapshot of my work: bineetbhusandas.github.io. Open to Senior SE roles — would love to connect."*
+   > *"Hi [Name], I'm a Senior Java developer (4.8+ yrs, Spring Boot + AWS + microservices). Quick snapshot of my work: bineetbhusandas.github.io. Open to Senior SE roles — would love to connect."*
 4. **Comment/post on LinkedIn** with a link back to a project — drives profile + portfolio visits.
 5. **Use it in applications** wherever there's a "Portfolio/Website" field — many ATS forms have one.
 6. **Keep it current** — update the projects as you ship new things; recency signals an active engineer.
@@ -97,5 +97,9 @@ reusable frameworks, Module Lead / Lead Developer, zero critical defects.
 ---
 
 ## F) Privacy note
-The site intentionally shows **email + LinkedIn + GitHub only** — no phone number or DOB (good practice for
-a public page). Recruiters reach you via email/LinkedIn, then you share your number directly.
+The page itself shows **LinkedIn only** for contact: no email address, phone number or DOB in the page text
+(a public page invites spam). Recruiters message you on LinkedIn, then you share your number directly.
+Note: the downloadable resume PDF still carries the phone and email in its header, like every resume sent to employers.
+
+Content rules the page follows (same as the resume): domain-neutral wording, High Achiever is an appraisal rating
+(never an "award"), estimates stay "estimated", Kafka/Kubernetes/Docker only under working knowledge, MCA only.
