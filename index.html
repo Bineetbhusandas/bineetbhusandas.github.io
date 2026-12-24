@@ -252,7 +252,7 @@
           <h6>Impact</h6>
           <ul>
             <li>Per-feature search work cut from hours to minutes; the access-control system was <strong>adopted by another team</strong>.</li>
-            <li>Response times down by <strong>an estimated 50%+</strong> on the hottest read paths.</li>
+            <li>Response times down by <strong>about 50%</strong> on the hottest read paths.</li>
             <li>Team-wide coding standards, the JUnit guideline and SonarQube/JaCoCo in the team's backend repositories, with peer pull requests and database schemas reviewed alongside the DBA.</li>
           </ul>
         </div>
@@ -320,7 +320,7 @@
         <div class="case-block approach">
           <h6>Approach &amp; key decisions</h6>
           <ul>
-            <li>Benchmarked each partner's API throughput, then moved sequential polling to per-partner parallel batches with Java multithreading (ExecutorService, CompletableFuture), async Lambda fan-out and per-partner rate limits: an <strong>estimated 10-15x throughput gain</strong>.</li>
+            <li>Benchmarked each partner's API throughput, then moved sequential polling to per-partner parallel batches with Java multithreading (ExecutorService, CompletableFuture), async Lambda fan-out and per-partner rate limits: <strong>about 10-15x more throughput</strong>.</li>
             <li>Owned <strong>50+ production REST APIs</strong> with Swagger/OpenAPI contracts the Angular team integrated against, load-tested at about 400 concurrent calls.</li>
             <li>Built a secure <strong>inbound push API</strong> for a major global ocean carrier, with client-credential and scope-based authorization and a full audit trail, tuned for about 200 concurrent requests.</li>
             <li>Wrote <strong>3 carrier adapters</strong> and extended the shared Template Method framework that maps every carrier's format into one internal event model.</li>
