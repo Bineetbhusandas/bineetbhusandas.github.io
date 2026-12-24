@@ -108,7 +108,7 @@
         <div class="p-ico">🛡</div>
         <h4>Prevention beats firefighting</h4>
         <p>Idempotent consumers, dead-letter queues and the Transactional Outbox Pattern exist so incidents
-          don't happen, and I completed about 95% of my tasks on the current platform without defects. The charge
+          don't happen. The charge
           automation platform went live with <strong>zero critical defects</strong>, by design, not luck.</p>
       </article>
       <article class="principle reveal">
@@ -244,7 +244,7 @@
             <li>A <strong>Hibernate/JPA search framework</strong> (dynamic JPQL, 23 filter operators) reused across <strong>22+ entities</strong>.</li>
             <li>A <strong>Java 21 virtual-thread scheduler</strong> that replaced duplicated scheduling code and runs <strong>10 modules</strong>, each switchable at runtime from the database.</li>
             <li>A <strong>caching framework</strong> (Caffeine for the single-instance scheduler, Redis on Amazon ElastiCache for services running on several instances) with per-key locking and background refresh, and a <strong>CQRS-style read model</strong> refreshed through a queue, which ended database lock contention between parallel Lambdas.</li>
-            <li>A <strong>Java staging pipeline</strong> that replaced a stored-procedure shipment upload and cut validation of ~5,000 records <strong>from about 15 minutes to under 5</strong>, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises app send data without AWS credentials.</li>
+            <li>A <strong>Java pipeline</strong> that replaced a stored-procedure shipment upload and cut validation of ~5,000 records <strong>from about 15 minutes to under 5</strong>, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises app send data without AWS credentials.</li>
             <li>New <strong>Angular pages</strong> for user access, role management and CSV bulk upload, wired to the matching Spring Boot APIs.</li>
           </ul>
         </div>
@@ -323,7 +323,7 @@
             <li>Benchmarked each partner's API throughput, then moved sequential polling to per-partner parallel batches with Java multithreading (ExecutorService, CompletableFuture), async Lambda fan-out and per-partner rate limits: <strong>about 10-15x more throughput</strong>.</li>
             <li>Owned <strong>50+ production REST APIs</strong> with Swagger/OpenAPI contracts the Angular team integrated against, load-tested at about 400 concurrent calls.</li>
             <li>Built a secure <strong>inbound push API</strong> for a major global ocean carrier, with client-credential and scope-based authorization and a full audit trail, tuned for about 200 concurrent requests.</li>
-            <li>Wrote <strong>3 carrier adapters</strong> and extended the shared Template Method framework that maps every carrier's format into one internal event model.</li>
+            <li>Built <strong>11 carrier adapters</strong> and extended the shared Template Method framework that maps every carrier's format into one internal event model.</li>
             <li>As sole developer, built the <strong>Java/Lambda service behind RPA-based tracking</strong> for about 16 carriers with no API (about 50K-100K shipments a day).</li>
             <li>As an intern, shipped a customer-facing <strong>serverless integration</strong> (Spring Cloud Function on AWS Lambda) for about 10-15K shipments a day that replaced a manual daily handoff, cutting data latency from once a day to <strong>under 15 minutes</strong>.</li>
           </ul>
@@ -333,7 +333,7 @@
           <ul>
             <li>Faster tracking cycles and wider coverage.</li>
             <li>Managed <strong>about 26 biweekly releases</strong> (DB migrations, AWS CodePipeline deployments, rollback) with <strong>zero release-related production issues</strong>.</li>
-            <li>Mentored <strong>about 6 engineers</strong>, who went on to deliver <strong>about 11 more adapters</strong>; promoted twice on this platform.</li>
+            <li>Mentored <strong>about 6 engineers</strong> on the adapter framework; promoted twice on this platform.</li>
           </ul>
         </div>
       </div>
