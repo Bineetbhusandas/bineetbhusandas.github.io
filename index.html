@@ -51,7 +51,7 @@
         <span class="grad">reusable frameworks</span> a whole team builds on.
       </p>
       <p class="sub reveal">
-        4.8+ years of Java and Spring Boot on AWS for a US-based global client. Today I lead a module on a
+        5 years of Java and Spring Boot on AWS for a US-based global client. Today I lead a module on a
         multi-tenant platform that processes <strong>millions of events a day</strong>, with idempotent consumers
         and the Transactional Outbox Pattern. Earlier I led a 9-person team that took a greenfield platform
         live in about 4 months with <strong>zero critical defects</strong>.
@@ -108,7 +108,7 @@
         <div class="p-ico">🛡</div>
         <h4>Prevention beats firefighting</h4>
         <p>Idempotent consumers, dead-letter queues and the Transactional Outbox Pattern exist so incidents
-          don't happen, and I have consistently had the lowest feature-to-bug ratio on my team. The charge
+          don't happen, and I have consistently had the fewest bugs per feature on my team. The charge
           automation platform went live with <strong>zero critical defects</strong>, by design, not luck.</p>
       </article>
       <article class="principle reveal">
@@ -242,7 +242,7 @@
             <li>A <strong>user-company access-control system</strong> for <strong>10K+ companies</strong> with bulk assignment and lazy loading.</li>
             <li>A <strong>shared backend layer</strong>: read/write database routing via Spring AOP, a trace-ID exception framework and the team's REST API standards.</li>
             <li>A <strong>Hibernate/JPA search framework</strong> (dynamic JPQL, 23 filter operators) reused across <strong>22+ entities</strong>.</li>
-            <li>A <strong>Java 21 virtual-thread scheduler</strong> that replaced duplicated scheduling code and runs <strong>9 production modules</strong>, each switchable at runtime from the database.</li>
+            <li>A <strong>Java 21 virtual-thread scheduler</strong> that replaced duplicated scheduling code and runs <strong>10 modules</strong>, each switchable at runtime from the database.</li>
             <li>A <strong>caching framework</strong> (Caffeine for the single-instance scheduler, Redis on Amazon ElastiCache for services running on several instances) with per-key locking and background refresh, and a <strong>CQRS-style read model</strong> refreshed through a queue, which ended database lock contention between parallel Lambdas.</li>
             <li>A <strong>Java staging pipeline</strong> that replaced a stored-procedure shipment upload, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises client send data without AWS credentials.</li>
             <li>New <strong>Angular pages</strong> for user access, role management and CSV bulk upload, wired to the matching Spring Boot APIs.</li>
@@ -253,7 +253,7 @@
           <ul>
             <li>Per-feature search work cut from hours to minutes; the access-control system was <strong>adopted by another team</strong>.</li>
             <li>Response times down by <strong>an estimated 50%+</strong> on the hottest read paths.</li>
-            <li>Team-wide coding standards, the JUnit guideline and SonarQube/JaCoCo quality gates across all backend projects, with peer pull requests and database schemas reviewed alongside the DBA.</li>
+            <li>Team-wide coding standards, the JUnit guideline and SonarQube/JaCoCo in the team's backend repositories, with peer pull requests and database schemas reviewed alongside the DBA.</li>
           </ul>
         </div>
       </div>
@@ -282,7 +282,7 @@
         <div class="case-block approach">
           <h6>Approach &amp; key decisions</h6>
           <ul>
-            <li>Led a <strong>9-person cross-functional team</strong> (backend, frontend, BA, QA) as the client's primary technical contact.</li>
+            <li>Led a <strong>9-person cross-functional team</strong> (backend, frontend, BA, QA) and owned the backend design.</li>
             <li>Designed the <strong>core database schema</strong> and the end-to-end backend data flow, including denormalized event tables that avoid one-to-many joins on the hot path.</li>
             <li>Designed and built the multi-currency <strong>Cost Calculator</strong> and <strong>Contract Matching</strong> engines, matching each batch of shipments against a cached contract list in parallel SQS batches.</li>
             <li>Auth0-backed <strong>RBAC with data isolation</strong>, a shared common framework, and customer threshold alerts (an HTML email with a CSV of affected items) delivered by the team under my lead.</li>

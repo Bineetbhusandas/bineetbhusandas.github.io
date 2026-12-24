@@ -86,7 +86,7 @@ reusable frameworks, Module Lead / Lead Developer, zero critical defects at go-l
 1. **Keep the link in your resume header** (already there).
 2. **Put it in your LinkedIn** "Featured" section + the Website/Contact field. Pin it.
 3. **Cold-DM recruiters** with it:
-   > *"Hi [Name], I'm a Senior Java developer (4.8+ yrs, Spring Boot + AWS + microservices). Quick snapshot of my work: bineetbhusandas.github.io. Open to Senior SE roles — would love to connect."*
+   > *"Hi [Name], I'm a Senior Java developer (5 yrs, Spring Boot + AWS + microservices). Quick snapshot of my work: bineetbhusandas.github.io. Open to Senior SE roles — would love to connect."*
 4. **Comment/post on LinkedIn** with a link back to a project — drives profile + portfolio visits.
 5. **Use it in applications** wherever there's a "Portfolio/Website" field — many ATS forms have one.
 6. **Keep it current** — update the projects as you ship new things; recency signals an active engineer.
