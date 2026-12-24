@@ -108,7 +108,7 @@
         <div class="p-ico">🛡</div>
         <h4>Prevention beats firefighting</h4>
         <p>Idempotent consumers, dead-letter queues and the Transactional Outbox Pattern exist so incidents
-          don't happen, and I have consistently had the fewest bugs per feature on my team. The charge
+          don't happen, and I completed about 95% of my tasks on the current platform without defects. The charge
           automation platform went live with <strong>zero critical defects</strong>, by design, not luck.</p>
       </article>
       <article class="principle reveal">
@@ -244,7 +244,7 @@
             <li>A <strong>Hibernate/JPA search framework</strong> (dynamic JPQL, 23 filter operators) reused across <strong>22+ entities</strong>.</li>
             <li>A <strong>Java 21 virtual-thread scheduler</strong> that replaced duplicated scheduling code and runs <strong>10 modules</strong>, each switchable at runtime from the database.</li>
             <li>A <strong>caching framework</strong> (Caffeine for the single-instance scheduler, Redis on Amazon ElastiCache for services running on several instances) with per-key locking and background refresh, and a <strong>CQRS-style read model</strong> refreshed through a queue, which ended database lock contention between parallel Lambdas.</li>
-            <li>A <strong>Java staging pipeline</strong> that replaced a stored-procedure shipment upload, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises app send data without AWS credentials.</li>
+            <li>A <strong>Java staging pipeline</strong> that replaced a stored-procedure shipment upload and cut validation of ~5,000 records <strong>from about 15 minutes to under 5</strong>, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises app send data without AWS credentials.</li>
             <li>New <strong>Angular pages</strong> for user access, role management and CSV bulk upload, wired to the matching Spring Boot APIs.</li>
           </ul>
         </div>
