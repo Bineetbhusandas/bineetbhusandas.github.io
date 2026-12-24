@@ -283,7 +283,7 @@
           <h6>Approach &amp; key decisions</h6>
           <ul>
             <li>Lead Developer in a <strong>9-member team</strong>: owned the backend design, guided the developers and worked with the BA and testers.</li>
-            <li>Designed the <strong>core database schema</strong> and the end-to-end backend data flow, including denormalized event tables that avoid one-to-many joins on the hot path.</li>
+            <li>Designed the <strong>core database schema</strong> and the end-to-end backend data flow, including denormalized tables that keep <strong>8 key events in one row per container</strong>, which reduces joins.</li>
             <li>Designed and built the multi-currency <strong>Cost Calculator</strong> and <strong>Contract Matching</strong> engines, matching each batch of shipments against a cached contract list in parallel SQS batches.</li>
             <li>Auth0-backed <strong>RBAC with data isolation</strong>, a shared common framework, and customer threshold alerts (an HTML email with a CSV of affected items) delivered by the team under my lead.</li>
           </ul>
