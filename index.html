@@ -244,7 +244,7 @@
             <li>A <strong>Hibernate/JPA dynamic query framework</strong> (filters, sorting and paging, 23 filter operators) reused across <strong>22+ entities</strong>.</li>
             <li>A <strong>Java 21 virtual-thread scheduler</strong> that replaced duplicated scheduling code and runs <strong>10 modules</strong>, each switchable at runtime from the database.</li>
             <li>A <strong>caching framework</strong> (Caffeine for the single-instance scheduler, Redis on Amazon ElastiCache for services running on several instances) with per-key locking and background refresh, and a <strong>CQRS-style read model</strong> refreshed through a queue, which cut database lock errors between parallel Lambdas from many a day to very few.</li>
-            <li>A <strong>Java pipeline</strong> for CSV upload that cut validation <strong>from about 15 minutes</strong> with the older platform's stored procedure <strong>to under 5</strong>, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises app send data without AWS credentials.</li>
+            <li>A <strong>Java pipeline</strong> for CSV upload that cut validation <strong>from about 15 minutes</strong> with the older platform's stored procedure <strong>to under 5 minutes</strong>, and an <strong>API Gateway and Lambda entry point</strong> that lets an on-premises app send data without AWS credentials.</li>
             <li>New <strong>Angular pages</strong> for user access, role management and CSV bulk upload, wired to the matching Spring Boot APIs.</li>
           </ul>
         </div>
