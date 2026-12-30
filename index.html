@@ -85,7 +85,7 @@
   <section class="impact" id="impact">
     <div class="impact-grid">
       <div class="metric reveal"><span class="num" data-count="10" data-suffix="K+">0</span><span class="lbl">Companies under access control</span></div>
-      <div class="metric reveal"><span class="num" data-count="300" data-suffix="K+">0</span><span class="lbl">Shipments matched a day</span></div>
+      <div class="metric reveal"><span class="num" data-count="300" data-suffix="K+">0</span><span class="lbl">Containers matched a day</span></div>
       <div class="metric reveal"><span class="num" data-count="50" data-suffix="+">0</span><span class="lbl">Partner integrations</span></div>
       <div class="metric reveal"><span class="num" data-count="0" data-suffix="">0</span><span class="lbl">Critical defects at go-live</span></div>
       <div class="metric reveal"><span class="num" data-count="4" data-suffix="">0</span><span class="lbl">Promotions since 2022</span></div>
@@ -284,7 +284,8 @@
           <ul>
             <li>Lead Developer in a <strong>9-member team</strong>: owned the backend design, guided the developers and worked with the BA and testers.</li>
             <li>Designed the <strong>core database schema</strong> and the end-to-end backend data flow, including denormalized tables that keep <strong>8 key events in one row instead of separate rows</strong>, which reduces joins.</li>
-            <li>Designed and built the multi-currency <strong>Cost Calculator</strong> and <strong>Contract Matching</strong> engines, matching each batch of shipments against a cached contract list in parallel SQS batches.</li>
+            <li>Designed a <strong>hash-key contract matching engine</strong>: contracts are held in an in-memory hash map, and each container builds the same key and finds its contract with an <strong>O(1) lookup</strong>. This avoids up to <strong>30 billion checks a day</strong>, and the daily run finishes in <strong>under 30 minutes</strong>.</li>
+            <li>Designed and built the multi-currency <strong>Cost Calculator</strong>, with free days and tiered daily rates.</li>
             <li>Auth0-backed <strong>RBAC with data isolation</strong>, a shared common framework, and customer threshold alerts (an HTML email with a CSV of affected items) delivered by the team under my lead.</li>
           </ul>
         </div>
